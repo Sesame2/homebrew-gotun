@@ -1,8 +1,8 @@
 class Gotun < Formula
   desc "Lightweight HTTP proxy over SSH"
   homepage "https://github.com/Sesame2/gotun"
-  url "https://github.com/Sesame2/gotun/archive/refs/tags/v0.6.1.tar.gz"
-  sha256 "d63768ad7ae61b2fa29f100e22af19b9d43886eb85712e64c58d24b9408b92c1"
+  url "https://github.com/Sesame2/gotun/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "58c9573ae8af40f1168e19000ab33bc15941871382d99990d530e93269bf83f4"
   license "MIT"
 
   livecheck do
